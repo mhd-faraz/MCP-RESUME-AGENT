@@ -1,0 +1,18 @@
+Asad
+Phone: 9875637859 | Email: asad@gmail.com
+
+EDUCATION
+B.Tech Computer Science — Chandigarh University (2025)
+
+EXPERIENCE
+Backend Developer Intern — TechStartup
+- Built REST APIs using Django and PostgreSQL
+- Implemented authentication with JWT tokens
+- Optimized database queries by 25%
+
+SKILLS
+Python, Django, PostgreSQL, REST APIs, Git, Docker, Linux
+
+PROJECTS
+Blog Platform — Full stack Django + React app
+Chat App — Real-time messaging using WebSockets

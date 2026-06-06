@@ -1,0 +1,18 @@
+Zeeshan
+Phone: 4789209754 | Email: zeeshan123@gmail.com
+
+EDUCATION
+B.Tech Computer Science — Chandigarh University (2025)
+
+EXPERIENCE
+DevOps Intern — CloudSystems
+- Managed CI/CD pipelines using GitHub Actions
+- Deployed apps on AWS EC2 and S3
+- Containerized applications using Docker and Kubernetes
+
+SKILLS
+AWS, Docker, Kubernetes, GitHub Actions, Linux, Python, Bash, Terraform
+
+PROJECTS
+Auto Deploy Pipeline — CI/CD using GitHub Actions + AWS
+Cloud Monitor — AWS resource monitoring dashboard

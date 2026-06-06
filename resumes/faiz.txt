@@ -1,0 +1,18 @@
+Faiz
+Phone: 9665347855 | Email: faiz123@gmail.com
+
+EDUCATION
+B.Tech Computer Science — Chandigarh University (2025)
+
+EXPERIENCE
+Frontend Developer Intern — DesignCo
+- Built responsive UI components in React
+- Integrated REST APIs with Axios
+- Improved page load speed by 40%
+
+SKILLS
+JavaScript, React, HTML, CSS, Tailwind CSS, Git, Figma, REST APIs
+
+PROJECTS
+Portfolio Website — Personal portfolio with animations
+E-commerce UI — React-based shopping frontend

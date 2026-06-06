@@ -1,0 +1,29 @@
+Job Title: Full Stack Developer (AI/ML Focus)
+
+Company: NexTech Solutions
+
+We are looking for a talented Full Stack Developer with:
+
+REQUIRED SKILLS
+- Python backend development (Django / FastAPI / Node.js)
+- React frontend development
+- REST API design and integration
+- Database management (PostgreSQL / MongoDB)
+- Git version control
+
+GOOD TO HAVE
+- LLM / AI integration (LangChain, Groq, OpenAI)
+- Cloud deployment (AWS / GCP)
+- Docker and containerization
+- WebRTC or real-time communication experience
+
+REQUIREMENTS
+- B.Tech in Computer Science
+- 1+ years experience (internship counts)
+- Strong problem-solving skills
+- Good communication skills
+
+WHAT WE OFFER
+- Competitive salary
+- Remote-friendly
+- AI-first product team

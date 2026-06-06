@@ -1,0 +1,18 @@
+Asif
+Phone: 9876543210 | Email: asif@gmail.com
+
+EDUCATION
+B.Tech Computer Science — Chandigarh University (2025)
+
+EXPERIENCE
+AI/ML Intern — DataLabs
+- Built ML models using scikit-learn and TensorFlow
+- Created LLM-based chatbot using LangChain and Groq
+- Developed RAG pipeline with ChromaDB and embeddings
+
+SKILLS
+Python, LangChain, TensorFlow, scikit-learn, ChromaDB, Groq, FastAPI, Git
+
+PROJECTS
+RAG Chatbot — PDF question answering using LangChain + Groq
+Resume Classifier — ML model for resume screening
